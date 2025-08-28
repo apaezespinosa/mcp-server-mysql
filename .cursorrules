@@ -1,0 +1,31 @@
+# Cursor Rules for MCP MySQL Server
+
+## Project Overview
+This is an MCP (Model Context Protocol) server for MySQL database connectivity. The server provides tools for querying, schema exploration, and database management.
+
+## Key Files
+- `src/index.ts` - Main server entry point
+- `src/connection.ts` - MySQL connection management
+- `src/tools/` - MCP tool implementations
+- `package.json` - Dependencies and scripts
+- `.env` - Environment configuration (copy from .env.example)
+
+## Development Commands
+- `npm run dev` - Start development server
+- `npm run build` - Build TypeScript to JavaScript
+- `npm start` - Start production server
+- `npm run watch` - Watch mode with auto-restart
+
+## MCP Tools Available
+1. `mysql_query` - Execute SQL queries
+2. `mysql_list_databases` - List available databases
+3. `mysql_list_tables` - List tables in database
+4. `mysql_describe_table` - Get table schema
+5. `mysql_get_schema` - Get complete database schema
+
+## Environment Variables
+Set these in `.env` file:
+- MYSQL_HOST, MYSQL_PORT, MYSQL_USER, MYSQL_PASSWORD, MYSQL_DATABASE
+
+## Testing
+Use the debug configurations in VS Code or run `npm run dev` to test the server.
